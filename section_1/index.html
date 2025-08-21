@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>JS assignment aug. 20</title>
+</head>
+
+<body>
+  <script>
+    // 1. Copy & Update Array
+    const fruits = ["apple", "banana", "mango"];
+
+
+    const newFruits = [...fruits, "orange"];
+
+    console.log("Original:", fruits);      
+    console.log("Copied & Updated:", newFruits); 
+
+    // 2. Merge Objects
+    const user = { name: "Alice", age: 20 };
+    const address = { city: "London", country: "UK" };
+
+    const merged = { ...user, ...address, role: "student" };
+
+    console.log(merged);
+
+    // 3. Callback Function
+    function processNumbers(numbers, callback) {
+      for (let num of numbers) {
+        callback(num);
+      }
+    }
+
+    processNumbers([1, 2, 3, 4], function (num) {
+      console.log(num * 2); 
+    });
+
+  </script>
+</body>
+
+</html>
